@@ -1,5 +1,9 @@
 # ParetoKit
 
+[![CI](https://github.com/SEU-CC/ParetoKit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SEU-CC/ParetoKit/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+
 **Lightweight Multi-Objective Optimization and Pareto Analysis Toolkit**
 
 ParetoKit ranks candidate tables with competing objectives. Use it to apply hard limits, extract the Pareto front, inspect all non-dominated layers, and compare trade-offs under explicit preferences. It also includes a seeded uniform random-search baseline for bounded continuous problems.
@@ -75,8 +79,8 @@ The demo generator writes three input tables alongside the figures using seeds 1
 
 ![Synthetic engineering candidates by feasibility, Pareto rank and recommendation](assets/constrained_engineering.png)
 
-## Limits and license status
+## Limits and license
 
 The exact rank calculation uses pairwise comparisons, with quadratic time in candidate count for a fixed objective count and quadratic storage for feasible candidates. The implementation suits small and medium tables. Figures support two or three objectives, while ranking supports any positive objective count. The random-search baseline samples continuous box bounds and returns the front observed within its evaluation budget.
 
-This is a private development preview. The license is pending review, with MIT proposed subject to rights and authorization confirmation.
+ParetoKit is released under the [MIT License](LICENSE).

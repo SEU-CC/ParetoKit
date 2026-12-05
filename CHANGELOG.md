@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 development preview
+## 0.1.0
 
 - Added mixed-direction Pareto dominance, front extraction, complete non-dominated ranks, and inclusive hard constraints.
 - Added min-max scaling and weighted ideal-point recommendations with tied candidates retained.

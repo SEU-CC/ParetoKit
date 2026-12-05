@@ -1,5 +1,9 @@
 # ParetoKit
 
+[![CI](https://github.com/SEU-CC/ParetoKit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SEU-CC/ParetoKit/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+
 ParetoKit 是轻量级多目标优化与 Pareto 分析工具。它支持最小化、最大化与混合方向，按硬约束筛选候选，保留重复目标值并计算完整非支配层级。工具可读取和导出 CSV、JSON，绘制二维和三维前沿，并提供固定种子的连续参数随机搜索基线。
 
 在项目根目录的 Python 3.11+ 虚拟环境中运行。
@@ -14,4 +18,4 @@ paretokit analyze demo_output/constrained_engineering.csv --objective throughput
 
 示例包含 ZDT1 公开基准、三目标合成问题和带温度及质量上限的合成工程候选。完整 API 用法和三张成图见 [英文文档](README.md)。运行依赖为 NumPy 和 Matplotlib，完整排名的时间和空间开销随可行候选数量二次增长。
 
-当前为私有开发预览。拟采用 MIT 许可证，待权属和授权确认。
+ParetoKit 采用 [MIT 许可证](LICENSE)。
